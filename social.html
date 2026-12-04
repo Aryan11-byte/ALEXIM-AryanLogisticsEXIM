@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Connect With ALEXIM | Social Media</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --navy: #080d14;
+    --navy-light: #111c28;
+    --gold: #c8ad79;
+    --gold-light: #e5d3aa;
+    --white: #f4f1e9;
+}
+
+body {
+    background: var(--navy);
+    color: var(--white);
+    font-family: 'Montserrat', sans-serif;
+    min-height: 100vh;
+}
+
+/* BACKGROUND */
+
+.background {
+    position: fixed;
+    inset: 0;
+    z-index: -2;
+
+    background:
+        radial-gradient(
+            circle at 50% 35%,
+            rgba(200,173,121,0.09),
+            transparent 45%
+        ),
+        linear-gradient(
+            135deg,
+            #080d14,
+            #111c28,
+            #080d14
+        );
+}
+
+/* NAVIGATION */
+
+nav {
+    width: 100%;
+    padding: 28px 7%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    border-bottom: 1px solid rgba(200,173,121,0.13);
+}
+
+.brand {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 32px;
+    letter-spacing: 5px;
+    color: var(--gold-light);
+}
+
+.back {
+    text-decoration: none;
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 3px;
+    transition: 0.3s;
+}
+
+.back:hover {
+    color: white;
+}
+
+/* MAIN */
+
+main {
+    max-width: 1150px;
+    margin: auto;
+    padding: 100px 25px 80px;
+    text-align: center;
+}
+
+/* HEADING */
+
+.eyebrow {
+    font-size: 9px;
+    letter-spacing: 6px;
+    color: var(--gold);
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(48px, 8vw, 85px);
+    font-weight: 400;
+    color: var(--gold-light);
+}
+
+.subtitle {
+    margin-top: 20px;
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: rgba(244,241,233,0.55);
+    line-height: 2;
+}
+
+.divider {
+    width: 65px;
+    height: 1px;
+    margin: 38px auto 65px;
+
+    background: linear-gradient(
+        to right,
+        transparent,
+        var(--gold),
+        transparent
+    );
+}
+
+/* SOCIAL GRID */
+
+.social-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    max-width: 950px;
+    margin: auto;
+}
+
+/* CARD */
+
+.social-card {
+    position: relative;
+    min-height: 220px;
+
+    padding: 35px 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-decoration: none;
+
+    background: rgba(255,255,255,0.025);
+
+    border: 1px solid rgba(200,173,121,0.19);
+
+    transition: all 0.45s ease;
+
+    overflow: hidden;
+}
+
+.social-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        135deg,
+        rgba(200,173,121,0.10),
+        transparent 60%
+    );
+
+    opacity: 0;
+    transition: 0.45s;
+}
+
+.social-card:hover {
+    transform: translateY(-9px);
+    border-color: var(--gold);
+    background: rgba(200,173,121,0.055);
+}
+
+.social-card:hover::before {
+    opacity: 1;
+}
+
+/* ICON */
+
+.icon {
+    width: 55px;
+    height: 55px;
+    margin-bottom: 24px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid rgba(200,173,121,0.55);
+    border-radius: 50%;
+
+    color: var(--gold-light);
+
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 25px;
+
+    position: relative;
+    z-index: 1;
+}
+
+/* TEXT */
+
+.social-card h2 {
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 3px;
+
+    color: var(--white);
+
+    position: relative;
+    z-index: 1;
+}
+
+.social-card p {
+    margin-top: 12px;
+
+    font-size: 9px;
+    letter-spacing: 2px;
+
+    color: rgba(244,241,233,0.45);
+
+    position: relative;
+    z-index: 1;
+}
+
+/* BOTTOM TEXT */
+
+.bottom {
+    margin-top: 85px;
+}
+
+.bottom p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 24px;
+    color: var(--gold-light);
+    letter-spacing: 1px;
+}
+
+.bottom span {
+    display: block;
+    margin-top: 14px;
+
+    font-size: 9px;
+    letter-spacing: 4px;
+
+    color: rgba(244,241,233,0.4);
+}
+
+/* FOOTER */
+
+footer {
+    padding: 30px 20px;
+    text-align: center;
+
+    border-top: 1px solid rgba(200,173,121,0.13);
+
+    font-size: 8px;
+    letter-spacing: 3px;
+
+    color: rgba(244,241,233,0.35);
+}
+
+/* MOBILE */
+
+@media(max-width: 750px) {
+
+    nav {
+        padding: 22px 6%;
+    }
+
+    .brand {
+        font-size: 25px;
+    }
+
+    main {
+        padding-top: 75px;
+    }
+
+    .social-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 13px;
+    }
+
+    .social-card {
+        min-height: 185px;
+        padding: 25px 12px;
+    }
+
+}
+
+@media(max-width: 420px) {
+
+    .social-grid {
+        grid-template-columns: 1fr;
+        max-width: 320px;
+    }
+
+    .social-card {
+        min-height: 165px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<nav>
+
+    <div class="brand">ALEXIM</div>
+
+    <a href="about.html" class="back">
+        ← BACK TO WEBSITE
+    </a>
+
+</nav>
+
+<main>
+
+    <div class="eyebrow">
+        STAY CONNECTED
+    </div>
+
+    <h1>
+        Connect With Us.
+    </h1>
+
+    <p class="subtitle">
+        FOLLOW OUR JOURNEY ACROSS THE DIGITAL WORLD.
+    </p>
+
+    <div class="divider"></div>
+
+    <div class="social-grid">
+
+        <!-- INSTAGRAM -->
+        <a href="https://www.instagram.com/YOUR_USERNAME/"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="social-card">
+
+            <div class="icon">IG</div>
+
+            <h2>INSTAGRAM</h2>
+
+            <p>FOLLOW OUR JOURNEY</p>
+
+        </a>
+
+        <!-- YOUTUBE -->
+        <a href="https://www.youtube.com/@YOUR_USERNAME"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="social-card">
+
+            <div class="icon">YT</div>
+
+            <h2>YOUTUBE</h2>
+
+            <p>WATCH & DISCOVER</p>
+
+        </a>
+
+        <!-- X -->
+        <a href="https://x.com/YOUR_USERNAME"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="social-card">
+
+            <div class="icon">X</div>
+
+            <h2>X</h2>
+
+            <p>JOIN THE CONVERSATION</p>
+
+        </a>
+
+        <!-- FACEBOOK -->
+        <a href="https://www.facebook.com/YOUR_USERNAME"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="social-card">
+
+            <div class="icon">f</div>
+
+            <h2>FACEBOOK</h2>
+
+            <p>CONNECT WITH US</p>
+
+        </a>
+
+        <!-- THREADS -->
+        <a href="https://www.threads.net/@YOUR_USERNAME"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="social-card">
+
+            <div class="icon">@</div>
+
+            <h2>THREADS</h2>
+
+            <p>FOLLOW THE DISCUSSION</p>
+
+        </a>
+
+    </div>
+
+    <div class="bottom">
+
+        <p>
+            The World Is Connected.
+        </p>
+
+        <span>
+            ALEXIM · ARYAN LOGISTICS EXPORT IMPORT
+        </span>
+
+    </div>
+
+</main>
+
+<footer>
+
+    © 2026 ALEXIM. ALL RIGHTS RESERVED.
+
+</footer>
+
+</body>
+</html>

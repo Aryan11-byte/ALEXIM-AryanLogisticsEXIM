@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="ALEXIM — Decoding Global Trade. Import, export, customs house agency, air freight and sea freight services by Aryan Logistics Private Limited.">
+<title>ALEXIM | Decoding Global Trade</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#111820;--muted:#65717d;--line:#e7ebef;--paper:#fff;
+  --soft:#f5f7f8;--gold:#b58a45;--gold-light:#e9d5ae;
+  --max:1200px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--paper);color:var(--ink);overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.container{width:min(var(--max),91%);margin:auto}
+.topbar{min-height:42px;background:#080b0f;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:8px 4.5%;font-size:11px;letter-spacing:.2px}
+.top-email{display:flex;gap:18px;flex-wrap:wrap}
+.top-email a{opacity:.9}.top-email a:hover{color:var(--gold-light)}
+.top-social{display:flex;align-items:center;gap:15px}
+.top-social a{width:17px;height:17px;display:grid;place-items:center;opacity:.9;transition:.2s}
+.top-social a:hover{color:var(--gold-light);transform:translateY(-2px)}
+.top-social svg{width:16px;height:16px;fill:currentColor}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:25px}
+.brand{font-family:Manrope,sans-serif;font-weight:800;font-size:27px;letter-spacing:3px;line-height:1;color:#111820}
+.brand span{display:block;font-family:'DM Sans',sans-serif;font-size:9px;font-weight:600;letter-spacing:2.1px;color:var(--gold);margin-top:7px}
+.navlinks{display:flex;align-items:center;gap:27px}
+.navlinks a{font-size:11px;font-weight:700;letter-spacing:1.1px;text-transform:uppercase;color:#39434d;transition:.2s}
+.navlinks a:hover{color:var(--gold)}
+.navlinks .nav-cta{background:var(--ink);color:#fff;padding:13px 18px}
+.navlinks .nav-cta:hover{background:var(--gold);color:#fff}
+.menu{display:none;border:0;background:none;font-size:27px;color:var(--ink);cursor:pointer}
+.hero{min-height:590px;display:flex;align-items:center;position:relative;background:linear-gradient(90deg,rgba(255,255,255,.98) 0%,rgba(255,255,255,.91) 43%,rgba(255,255,255,.12) 100%),url('https://images.unsplash.com/photo-1494412519320-aa613dfb7738?auto=format&fit=crop&w=2000&q=85') center/cover}
+.hero-content{padding:105px 0 110px;max-width:720px}
+.kicker,.section-kicker{font-size:10px;font-weight:800;letter-spacing:3px;text-transform:uppercase;color:var(--gold)}
+.hero h1{font-family:Manrope,sans-serif;font-size:clamp(43px,7vw,78px);line-height:1.04;letter-spacing:-3px;margin:20px 0 16px;font-weight:800}
+.hero h1 span{color:var(--gold)}
+.hero .tagline{font-size:clamp(14px,2vw,18px);font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#34404b}
+.hero-copy{max-width:520px;color:#596571;font-size:14px;line-height:1.8;margin:23px 0 30px}
+.button{display:inline-flex;align-items:center;gap:12px;background:var(--ink);color:#fff;padding:15px 22px;font-size:10px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;transition:.25s}
+.button:hover{background:var(--gold);transform:translateY(-2px)}
+.button.light{background:#fff;color:var(--ink);border:1px solid var(--line);margin-left:9px}
+.button.light:hover{border-color:var(--gold);color:var(--gold)}
+section{padding:88px 0}
+.section-head{text-align:center;margin:0 auto 42px;max-width:700px}
+.section-head h2{font-family:Manrope,sans-serif;font-size:clamp(29px,4vw,44px);letter-spacing:-1.4px;line-height:1.15;margin-top:13px}
+.section-head p{color:var(--muted);font-size:13px;line-height:1.8;margin-top:13px}
+.products{background:var(--soft);overflow:hidden}
+.marquee-shell{overflow:hidden;position:relative}
+.marquee{display:flex;gap:18px;width:max-content;animation:scroll-left 48s linear infinite;padding:5px 0 18px}
+.marquee:hover,.cert-track:hover{animation-play-state:paused}
+@keyframes scroll-left{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.product-card{width:245px;background:#fff;border:1px solid var(--line);flex:none;box-shadow:0 8px 28px rgba(20,35,50,.045)}
+.product-card img{width:100%;height:155px;object-fit:cover;background:#e9edf0}
+.product-card div{padding:15px 16px}
+.product-card h3{font-size:12px;letter-spacing:1.3px;text-transform:uppercase}
+.product-card p{font-size:11px;color:var(--muted);margin-top:5px}
+.about{background:#fff}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center}
+.about-photo{height:400px;overflow:hidden;position:relative}
+.about-photo img{width:100%;height:100%;object-fit:cover}
+.about-photo:after{content:"";position:absolute;inset:16px;border:1px solid rgba(255,255,255,.75);pointer-events:none}
+.about-copy h2{font-family:Manrope,sans-serif;font-size:clamp(32px,4vw,48px);line-height:1.12;letter-spacing:-1.5px;margin:14px 0 19px}
+.about-copy h2 span{color:var(--gold)}
+.brand-lines{display:grid;gap:12px;margin-top:23px}
+.brand-lines div{display:flex;align-items:center;gap:12px;color:#46515b;font-size:13px}
+.brand-lines b{width:7px;height:7px;background:var(--gold);display:inline-block;flex:none}
+.company-name{font-size:11px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;color:#26313b;margin-top:25px}
+.services{background:var(--soft)}
+.service-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.service-card{background:#fff;border:1px solid var(--line);padding:25px 17px;min-height:175px;transition:.25s}
+.service-card:hover{transform:translateY(-5px);border-color:var(--gold);box-shadow:0 12px 30px rgba(20,35,50,.07)}
+.service-icon{width:38px;height:38px;border:1px solid var(--gold-light);display:grid;place-items:center;color:var(--gold);font-size:18px;margin-bottom:20px}
+.service-card h3{font-family:Manrope,sans-serif;font-size:14px;line-height:1.4}
+.service-card p{font-size:11px;color:var(--muted);line-height:1.65;margin-top:8px}
+.certificates{background:#fff;overflow:hidden}
+.cert-track{display:flex;gap:14px;width:max-content;animation:scroll-left 35s linear infinite;padding:8px 0}
+.cert-badge{height:85px;min-width:175px;padding:15px 24px;border:1px solid var(--line);display:flex;flex-direction:column;justify-content:center;align-items:center;background:#fff}
+.cert-badge strong{font-family:Manrope,sans-serif;font-size:19px;letter-spacing:1px;color:#283541}
+.cert-badge span{font-size:8px;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);margin-top:5px}
+.why{background:#111820;color:#fff}
+.why .section-head p{color:#aab4bd}
+.why .section-head h2{color:#fff}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.why-card{border:1px solid rgba(255,255,255,.14);padding:25px 20px;min-height:155px}
+.why-card .number{font-family:Manrope,sans-serif;color:var(--gold-light);font-size:25px;font-weight:800}
+.why-card h3{font-size:13px;margin-top:13px}
+.why-card p{font-size:11px;color:#aab4bd;line-height:1.7;margin-top:7px}
+.cta{background:#f5f7f8;text-align:center}
+.cta h2{font-family:Manrope,sans-serif;font-size:clamp(28px,4vw,42px);letter-spacing:-1px;margin:12px 0}
+.cta p{color:var(--muted);font-size:13px;margin:0 auto 24px}
+footer{background:#080b0f;color:#fff;padding:32px 0}
+.footer-row{display:flex;justify-content:space-between;align-items:center;gap:25px;flex-wrap:wrap}
+.footer-brand{font-family:Manrope,sans-serif;font-weight:800;font-size:23px;letter-spacing:3px}
+.footer-brand small{display:block;font:600 9px 'DM Sans',sans-serif;letter-spacing:1.6px;color:var(--gold-light);margin-top:6px}
+.footer-links{display:flex;gap:20px;flex-wrap:wrap}
+.footer-links a{font-size:10px;color:#c0c7ce;text-transform:uppercase;letter-spacing:1px}
+.footer-links a:hover{color:var(--gold-light)}
+.copyright{font-size:10px;color:#89939d;margin-top:25px;border-top:1px solid #252b31;padding-top:18px}
+@media(max-width:900px){.navlinks{gap:15px}.navlinks a{font-size:9px}.service-grid{grid-template-columns:repeat(3,1fr)}.why-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){
+ .topbar{align-items:flex-start}.top-email{gap:6px;flex-direction:column}.top-social{gap:11px;padding-top:3px}
+ .nav{height:68px}.menu{display:block}
+ .navlinks{display:none;position:absolute;top:68px;left:0;width:100%;padding:22px 5%;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}
+ .navlinks.active{display:flex}.navlinks a{font-size:11px}
+ .hero{min-height:540px;background-position:58% center}.hero-content{padding:85px 0}.hero h1{letter-spacing:-2px}
+ .button.light{margin:10px 0 0}.about-grid{grid-template-columns:1fr;gap:32px}.about-photo{height:280px}
+ section{padding:67px 0}.service-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:430px){.service-grid,.why-grid{grid-template-columns:1fr 1fr;gap:9px}.service-card{padding:18px 12px}.service-card h3{font-size:12px}.why-card{padding:18px 13px}.product-card{width:210px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.marquee,.cert-track{animation:none}}
+</style>
+</head>
+<body>
+
+<!-- TOP CONTACT + SOCIAL BAR: replace the social URLs with the official ALEXIM page links. -->
+<div class="topbar">
+  <div class="top-email">
+    <a href="mailto:support@alexim.in">support@alexim.in</a>
+    <a href="mailto:aryanlogisitcs@alexim.in">aryanlogisitcs@alexim.in</a>
+  </div>
+  <div class="top-social" aria-label="ALEXIM social media">
+    <a href="https://www.instagram.com/YOUR_INSTAGRAM/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2.2A2.8 2.8 0 0 0 4.2 7v10A2.8 2.8 0 0 0 7 19.8h10a2.8 2.8 0 0 0 2.8-2.8V7A2.8 2.8 0 0 0 17 4.2H7zm5 3.1a4.7 4.7 0 1 1 0 9.4 4.7 4.7 0 0 1 0-9.4zm0 2.2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zm5.1-3.5a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2z"/></svg></a>
+    <a href="https://www.youtube.com/@YOUR_YOUTUBE" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg></a>
+    <a href="https://x.com/YOUR_X" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3L12 14.6 5.6 22H2.4l7.3-8.4L1.9 2h6.5l4.5 6.8L18.9 2zm-1.1 18h1.7L7.4 3.9H5.6L17.8 20z"/></svg></a>
+    <a href="https://www.facebook.com/YOUR_FACEBOOK" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 22v-8.9h3l.5-3.5h-3.5V7.4c0-1 .3-1.7 1.8-1.7h1.9V2.6c-.3 0-1.5-.1-2.8-.1-2.8 0-4.7 1.7-4.7 4.8v2.3H6.6v3.5h3.1V22h3.8z"/></svg></a>
+  </div>
+</div>
+
+<header>
+  <div class="container nav">
+    <a class="brand" href="index.html">ALEXIM<span>DECODING GLOBAL TRADE</span></a>
+    <button class="menu" aria-label="Open navigation" onclick="document.getElementById('navlinks').classList.toggle('active')">☰</button>
+    <nav class="navlinks" id="navlinks">
+      <a href="#home">Home</a>
+      <a href="#products">Products</a>
+      <a href="#about">About</a>
+      <a href="service.html">Services</a>
+      <a href="founders.html">Founders</a>
+      <a href="social.html">Social Media</a>
+      <a class="nav-cta" href="#contact">Enquire Now</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="container">
+    <div class="hero-content">
+      <div class="kicker">Aryan Logistics Private Limited presents</div>
+      <h1>IMPORT.<br>EXPORT.<br><span>CONNECT.</span></h1>
+      <div class="tagline">ALEXIM — Decoding Global Trade</div>
+      <p class="hero-copy">Connecting products, businesses and markets through dependable international trade and logistics solutions.</p>
+      <a class="button" href="#products">Explore Our Products <span>→</span></a>
+      <a class="button light" href="service.html">Our Services</a>
+    </div>
+  </div>
+</section>
+
+<section class="products" id="products">
+  <div class="container section-head">
+    <div class="section-kicker">Our product portfolio</div>
+    <h2>Products We <span style="color:var(--gold)">Import</span></h2>
+    <p>A selection of product categories across our import interests.</p>
+  </div>
+  <div class="marquee-shell">
+    <div class="marquee">
+      <article class="product-card"><img src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=700&q=80" alt="Laboratory chemicals"><div><h3>Chemicals</h3><p>Industrial and specialty chemicals</p></div></article>
+      <article class="product-card"><img src="https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=700&q=80" alt="Pharmaceutical products"><div><h3>Pharma</h3><p>Pharmaceutical product categories</p></div></article>
+      <article class="product-card"><img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=80" alt="Cosmetic skincare products"><div><h3>Cosmetics</h3><p>Beauty and personal care</p></div></article>
+      <article class="product-card"><img src="https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&w=700&q=80" alt="Toys"><div><h3>Toys</h3><p>Toys and lifestyle products</p></div></article>
+      <article class="product-card"><img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=700&q=80" alt="Citric acid food ingredient"><div><h3>Citric Acid</h3><p>Food and industrial ingredient</p></div></article>
+      <article class="product-card"><img src="https://images.unsplash.com/photo-1622597467836-f3285f2131b8?auto=format&fit=crop&w=700&q=80" alt="Beverage"><div><h3>MSG</h3><p>Food ingredient category</p></div></article>
+      <article class="product-card"><img src="https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&w=700&q=80" alt="Energy drink cans"><div><h3>Energy Drinks</h3><p>Packaged beverage products</p></div></article>
+      <article class="product-card"><img src="https://images.unsplash.com/photo-1547514701-42782101795e?auto=format&fit=crop&w=700&q=80" alt="Dates"><div><h3>Dates</h3><p>Dates and food products</p></div></article>
+      <!-- Duplicate cards create a seamless continuous marquee. -->
+      <article class="product-card"><img src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=700&q=80" alt="Laboratory chemicals"><div><h3>Chemicals</h3><p>Industrial and specialty chemicals</p></div></article>
+      <article class="product-card"><img src="https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=700&q=80" alt="Pharmaceutical products"><div><h3>Pharma</h3><p>Pharmaceutical product categories</p></div></article>
+      <article class="product-card"><img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=80" alt="Cosmetic skincare products"><div><h3>Cosmetics</h3><p>Beauty and personal care</p></div></article>
+      <article class="product-card"><img src="https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&w=700&q=80" alt="Toys"><div><h3>Toys</h3><p>Toys and lifestyle products</p></div></article>
+      <article class="product-card"><img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=700&q=80" alt="Citric acid food ingredient"><div><h3>Citric Acid</h3><p>Food and industrial ingredient</p></div></article>
+      <article class="product-card"><img src="https://images.unsplash.com/photo-1622597467836-f3285f2131b8?auto=format&fit=crop&w=700&q=80" alt="MSG food ingredient"><div><h3>MSG</h3><p>Food ingredient category</p></div></article>
+      <article class="product-card"><img src="https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&w=700&q=80" alt="Energy drinks"><div><h3>Energy Drinks</h3><p>Packaged beverage products</p></div></article>
+      <article class="product-card"><img src="https://images.unsplash.com/photo-1547514701-42782101795e?auto=format&fit=crop&w=700&q=80" alt="Dates and dried fruit"><div><h3>Dates &amp; More</h3><p>Food products and other categories</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="container about-grid">
+    <div class="about-photo"><img src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=1200&q=85" alt="Cargo containers at a shipping port"></div>
+    <div class="about-copy">
+      <div class="section-kicker">A little about us</div>
+      <h2>Global trade.<br><span>Clear direction.</span></h2>
+      <p style="font-size:14px;color:var(--muted);line-height:1.8">ALEXIM is the import-export brand of Aryan Logistics Private Limited.</p>
+      <div class="brand-lines">
+        <div><b></b>Connecting suppliers and markets.</div>
+        <div><b></b>Focused on import and export opportunities.</div>
+        <div><b></b>Supported by logistics and customs expertise.</div>
+        <div><b></b>Building business relationships across borders.</div>
+      </div>
+      <div class="company-name">Company: Aryan Logistics Private Limited</div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-kicker">What we do</div>
+      <h2>Our Trade &amp; Logistics Services</h2>
+      <p>Import, export and freight support for your business requirements.</p>
+    </div>
+    <div class="service-grid">
+      <article class="service-card"><div class="service-icon">↔</div><h3>Importer</h3><p>Import sourcing and trade coordination.</p></article>
+      <article class="service-card"><div class="service-icon">⇄</div><h3>Exporter</h3><p>Export support and international trade coordination.</p></article>
+      <article class="service-card"><div class="service-icon">▤</div><h3>CHA</h3><p>Customs House Agent services and clearance support.</p></article>
+      <article class="service-card"><div class="service-icon">✈</div><h3>Air Freight</h3><p>Air cargo movement for time-sensitive shipments.</p></article>
+      <article class="service-card"><div class="service-icon">▰</div><h3>Sea Freight</h3><p>Ocean freight solutions for cargo movement.</p></article>
+    </div>
+    <div style="text-align:center;margin-top:32px"><a class="button" href="service.html">View All Services →</a></div>
+  </div>
+</section>
+
+<section class="certificates">
+  <div class="container section-head">
+    <div class="section-kicker">Trade &amp; regulatory framework</div>
+    <h2>Compliance &amp; Documentation</h2>
+    <p>Relevant approvals and registrations depend on the product, shipment and destination market.</p>
+  </div>
+  <div class="marquee-shell">
+    <div class="cert-track">
+      <div class="cert-badge"><strong>FDA</strong><span>Regulatory framework</span></div>
+      <div class="cert-badge"><strong>FSSAI</strong><span>Food safety authority</span></div>
+      <div class="cert-badge"><strong>IEC</strong><span>Import export code</span></div>
+      <div class="cert-badge"><strong>GST</strong><span>Tax registration</span></div>
+      <div class="cert-badge"><strong>CHA</strong><span>Customs clearance</span></div>
+      <div class="cert-badge"><strong>APEDA</strong><span>Export promotion</span></div>
+      <div class="cert-badge"><strong>FDA</strong><span>Regulatory framework</span></div>
+      <div class="cert-badge"><strong>FSSAI</strong><span>Food safety authority</span></div>
+      <div class="cert-badge"><strong>IEC</strong><span>Import export code</span></div>
+      <div class="cert-badge"><strong>GST</strong><span>Tax registration</span></div>
+      <div class="cert-badge"><strong>CHA</strong><span>Customs clearance</span></div>
+      <div class="cert-badge"><strong>APEDA</strong><span>Export promotion</span></div>
+    </div>
+  </div>
+  <p style="text-align:center;font-size:10px;color:#7a858e;margin:18px auto 0;width:min(900px,90%)">Please display only registrations, licences and approvals actually held by the company and applicable to the relevant products or activities. These text labels are not official certification logos.</p>
+</section>
+
+<section class="why">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-kicker">The ALEXIM advantage</div>
+      <h2>Why Choose Us?</h2>
+      <p>Trade support built around practical coordination and clear communication.</p>
+    </div>
+    <div class="why-grid">
+      <article class="why-card"><div class="number">01</div><h3>Industry Experience</h3><p>Grounded in practical EXIM and logistics knowledge.</p></article>
+      <article class="why-card"><div class="number">02</div><h3>End-to-End Support</h3><p>Import, export, customs and freight services in one place.</p></article>
+      <article class="why-card"><div class="number">03</div><h3>Global Outlook</h3><p>Focused on connecting businesses with international markets.</p></article>
+      <article class="why-card"><div class="number">04</div><h3>Clear Communication</h3><p>Responsive coordination at every stage of the trade process.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="contact">
+  <div class="container">
+    <div class="section-kicker">Let's work together</div>
+    <h2>Take Your Business Beyond Borders.</h2>
+    <p>For import, export, customs and freight enquiries, get in touch with our team.</p>
+    <a class="button" href="mailto:support@alexim.in">Email ALEXIM →</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-row">
+      <a href="index.html" class="footer-brand">ALEXIM<small>DECODING GLOBAL TRADE</small></a>
+      <div class="footer-links">
+        <a href="social.html">Social Media</a>
+        <a href="service.html">Services</a>
+        <a href="founders.html">Founders</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div style="font-size:11px;color:#c0c7ce">Aryan Logistics Private Limited</div>
+    </div>
+    <div class="copyright">© 2026 ALEXIM. All rights reserved.</div>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('.navlinks a').forEach(link=>{
+  link.addEventListener('click',()=>document.getElementById('navlinks').classList.remove('active'));
+});
+</script>
+</body>
+</html>
